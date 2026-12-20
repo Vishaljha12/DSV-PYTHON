@@ -37,6 +37,7 @@ if df.empty:
     raise ValueError("No valid records found in dataset.")
 
 app = Dash(__name__)
+server = app.server
 
 neighbourhoods = sorted(df['neighbourhood'].unique())
 min_price = int(df['price'].min())
@@ -147,4 +148,4 @@ def update_map(selected_neighbourhood, selected_max_price):
     return fig
 
 if __name__ == '__main__':
-    app.run(jupyter_mode='inline', port=8052)
+    app.run(host='0.0.0.0', port=8052)
