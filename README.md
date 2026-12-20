@@ -17,14 +17,14 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Run locally (listens on `0.0.0.0:8052`):
+Run locally (listens on `0.0.0.0:8052` or `$PORT`):
 
 ```bash
-python untitled0.py
+python app.py
 ```
 
 Or serve with Gunicorn:
 
 ```bash
-gunicorn untitled0:server
+gunicorn app:app
 ```
